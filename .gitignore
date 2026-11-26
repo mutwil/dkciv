@@ -1,0 +1,10 @@
+# Large cached raw & intermediate pipeline downloads (~315 MB; re-fetched via `python3 -m pipeline fetch`)
+data/raw/
+data/interim/
+
+# Python & macOS artifacts
+__pycache__/
+*.py[cod]
+*.part
+.DS_Store
+.venv/
